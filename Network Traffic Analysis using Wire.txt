@@ -1,0 +1,34 @@
+Network Traffic Analysis using Wireshark
+Objective:
+To capture live network packets and identify basic protocols.
+Tool Used:
+Wireshark
+Procedure:
+
+
+Installed Wireshark
+
+
+Captured packets on Wi-Fi interface
+
+
+Generated traffic using web browsing and ping
+
+
+Applied protocol filters
+
+
+Protocols Identified:
+
+
+DNS – Used for domain name resolution
+
+
+TCP – Ensures reliable data transmission
+
+
+ICMP – Used for ping and connectivity check
+
+
+Conclusion:
+Wireshark was successfully used to capture and analyze live network traffic.
